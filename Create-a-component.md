@@ -1,0 +1,30 @@
+To create a new component, the file must be added in `client/components/`. All components are React elements (hence the `.jsx` file extension).
+
+**Step 1: create the file**
+
+First, think of a name for your component. Please use a singular form (aka tag not tags, header not headers). 
+
+Now, create a file with the name of the component. Make sure it has the `.jsx` file extension. Add it into the `client/components/` folder. For example, the nav element is in `client/components/nav.jsx`.
+
+
+**Step 2: add the starter React element code**
+
+Inside the file, we want to setup the basic code for a React element. Copy the following code into your component file:
+
+```js
+import styles from "";
+
+export default function Component() {
+  return ();
+}
+
+```
+
+Next, change the name for the component function to the name of your component. For example, the nav component would have `export default function Nav()`.
+
+**Step 3: add the styles file**
+
+To style your component, you need to add a CSS file. This goes inside the `client/styles/` folder.
+
+Create a file with the name of the component followed by `.module.css`. For example, the nav element is in `client/styles/Nav.module.css`.
+
