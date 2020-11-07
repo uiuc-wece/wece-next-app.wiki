@@ -28,3 +28,9 @@ To style your component, you need to add a CSS file. This goes inside the `clien
 
 Create a file with the name of the component followed by `.module.css`. For example, the nav element is in `client/styles/Nav.module.css`.
 
+**Step 4: link the styles file**
+Go back to the component file (`your_component_name.jsx`). In the first line, this is where we link the styles. Add the path to the styles file. For example, this is what it would be for the nav component:
+
+```js
+import styles from "../styles/Nav.module.css";
+```
