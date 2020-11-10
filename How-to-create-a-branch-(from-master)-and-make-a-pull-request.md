@@ -1,8 +1,25 @@
+# Contents
+[- How to create a new branch (from master)](#how-to-create-a-new-branch-from-master)
+
+[-- Step 1: get the latest version of master](#step-1-get-the-latest-version-of-master)
+
+[-- Step 2: create a new branch](#step-2-create-a-new-branch)
+
+[-- Step 3: make your first commit](#step-3-make-your-first-commit)
+
+[-- Step 4: push your branch](#step-4-push-your-branch)
+
+[- How to create a pull request](#how-to-create-a-pull-request)
+
+[-- Step 1: open a new pull request](#step-1-open-a-new-pull-request)
+
+[-- Step 2: write the pull request](#step-2-write-the-pull-request)
+
 # How to create a new branch (from master)
 
-## Step 1
+## Step 1: get the latest version of master
 
-**First, go on the master branch and make sure you have the latest version.**
+First, go on the master branch and make sure you have the latest version.
 
 1. Checkout master
 ```bash
@@ -14,9 +31,9 @@ git checkout master
 git pull
 ```
 
-## Step 2
+## Step 2: create a new branch
 
-**Next, create your branch.**
+Next, we will create your branch.
 ```bash
 git checkout -b "netid/branch_name"
 ```
@@ -25,9 +42,7 @@ git checkout -b "netid/branch_name"
 * `-b` creates a new branch
 * The branch name is the part in quotes. For the branch name, use your netid as an identifier for the team followed by a slash followed by what your branch is for. For example, if I were to create a branch for making a button component, I would name my branch `"eyc3/button_component"`. 
 
-## Step 3
-
-**Create your first commit.**
+## Step 3: make your first commit
 
 Once you create a new branch, you can make commits to it. If you are creating a new page, follow Step 1 of [Create a page](https://github.com/uiuc-wece/wece-next-app/wiki/Create-a-page). If you are creating a new component, follow Step 1 of [Create a component](https://github.com/uiuc-wece/wece-next-app/wiki/Create-a-component).
 
@@ -85,9 +100,9 @@ git commit -m "create file for new page"
 * The text inside the quotes is the message for the commit. Add a short description of the changes you have made.
 
 
-## Step 4
+## Step 4: push your branch
 
-**The next step is to push your branch to Github.com.**
+The next step is to push your branch to Github.com.
 
 ```bash
 git push
@@ -119,8 +134,7 @@ This means that your branch has been made and pushed onto Github!
 
 # How to create a pull request
 
-## Step 1
-**Open a new pull request.**
+## Step 1: open a new pull request
 
 Now, go to our **wece-next-app** Github. The link is: [https://github.com/uiuc-wece/wece-next-app](https://github.com/uiuc-wece/wece-next-app).
 
@@ -140,9 +154,7 @@ Now, click on the green button that says **Create pull request**.
 
 ![Create pull request](https://i.ibb.co/GpT6Gkd/Screen-Shot-2020-11-07-at-1-42-19-PM.png)
 
-## Step 2
-
-**Write the pull request.**
+## Step 2: write the pull request
 
 Now you should see a screen similar to the one below:
 
