@@ -28,8 +28,8 @@ Contains stories used for developing components and viewing with Storybook.
 ### server.js
 This is the file that starts the custom Express server for the WECE website. All routes are served out of `/api`.
 
-### /server/database
+### /database
 Inside is the setup for the MongoDB database.
 
-### /server/routes
+### /routes
 This folder contains all routes for the server where routes are served from `/api/{route_name}`.
