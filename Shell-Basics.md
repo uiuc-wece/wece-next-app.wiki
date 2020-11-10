@@ -1,11 +1,11 @@
 # Contents
-[- What is a shell?](#what-is-a-shell)
+* [What is a shell?](#what-is-a-shell)
 
-[- Common Shell Commands](#common-shell-commands)
+* [Common Shell Commands](#common-shell-commands)
 
-[- Command Options](#command-options)
+* [Command Options](#command-options)
 
-[- Shell Shortcuts](#shell-shortcuts)
+* [Shell Shortcuts](#shell-shortcuts)
 
 # What is a shell?
 
