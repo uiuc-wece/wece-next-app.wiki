@@ -1,3 +1,12 @@
+# Contents
+
+* [Check Branch](check-branch)
+* [Check Current Directory](check-current-directory)
+* [Check Status](check-status)
+* [Staging Changes](staging-changes)
+* [Commit Changes](commit-changes)
+* [Push Branch](push-branch)
+
 # Check Branch
 ## Look at current branch
 When you make changes, before you make a commit, check what branch you are on. If you're not sure what a branch is, look here: [[What is a branch?]](https://github.com/uiuc-wece/wece-next-app/wiki/Intro-to-Git#branch).
@@ -29,7 +38,7 @@ git checkout eyc3/setup_routes
 
 If you have not created your own branch yet, follow the instructions at [[How to create a new branch and first commit]](https://github.com/uiuc-wece/wece-next-app/wiki/How-to-create-a-branch-(from-master)-and-make-a-pull-request#how-to-create-a-new-branch-from-master) instead of this guide.
 
-# Check current directory
+# Check Current Directory
 ## Look at terminal prompt for current directory
 Your terminal / command prompt should have a prefix that tells you what folder you are in. It looks something like this:
 
@@ -122,7 +131,7 @@ no changes added to commit (use "git add" and/or "git commit -a")
 
 This says that I have modified two files: `api/routes/user.js` and `client/pages/join.jsx`. 
 
-# Staging changes
+# Staging Changes
 First, make sure you see your modified files from running `git status`. Then, you need to stage your changes for commit in order to commit to your branch. Staging just means adding a change to your commit.
 
 ## Stage one file
@@ -171,7 +180,7 @@ git add .
 
 The `.` just means we are adding all the files.
 
-# Commit changes
+# Commit Changes
 
 Now, you can commit your changes to your branch. To commit, run this:
 
@@ -184,7 +193,7 @@ git commit -m "create file for new page"
 * The text inside the quotes is the message for the commit. Add a short description of the changes you have made.
 
 
-# Push your branch
+# Push Branch
 
 The next step is to push your commit to your branch on Github.com. Run:
 
