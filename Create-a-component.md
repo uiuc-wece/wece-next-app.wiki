@@ -1,11 +1,8 @@
 # Contents
 
 * [Step 1: create the file](#step-1-create-the-file)
-
 * [Step 2: add the starter React element code](#step-2-add-the-starter-react-element-code)
-
 * [Step 3: add the styles file](#step-3-add-the-styles-file)
-
 * [Step 4: link the styles file](#step-4-link-the-styles-file)
 
 # Steps to create a component
