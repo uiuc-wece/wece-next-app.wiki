@@ -1,9 +1,7 @@
 # Content
 
 * [Step 1: create the file](#step-1-create-the-file)
-
 * [Step 2: add the basic page layout](#step-2-add-the-basic-page-layout)
-
 * [Step 3: customize the page](#step-3-customize-the-page)
 
 # Steps to creating a page
