@@ -208,4 +208,8 @@ To https://github.com/uiuc-wece/wece-next-app.git
   53a7dcf..111fc14 eyc3/setup_routes -> eyc3/setup_routes
 ```
 
-This means it has succeeded! If it says something like `Updates were rejected`, it means the push failed. In that case, follow the hints that are provided in the terminal / command prompt.
+This means it has succeeded! 
+
+If it says something like `Updates were rejected`, it means the push failed. In that case, follow the hints that are provided in the terminal / command prompt.
+
+If you haven't created a pull request yet, follow the instructions here: [[How to create a pull request]](https://github.com/uiuc-wece/wece-next-app/wiki/How-to-create-a-branch-(from-master)-and-make-a-pull-request#how-to-create-a-pull-request).
