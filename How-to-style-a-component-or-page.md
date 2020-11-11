@@ -116,4 +116,4 @@ If you are writing a page, our application can be run locally in the browser. To
 npm run dev
 ```
 
-Then, go to your page by adding `/your-page-name` to the browser. For example, if I want to view the `about` page, I will go to `http://localhost:3000/about`.
+Then, go to your page by adding `/your-page-name` to the browser. For example, if you want to view the `about` page, go to `http://localhost:3000/about`. When you make changes to the page, you can refresh the browser to see the updates.
