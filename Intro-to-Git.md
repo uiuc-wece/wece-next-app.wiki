@@ -2,6 +2,7 @@
 * [What is Git and Github?](#what-is-git-and-github)
 * [Key Terms](#key-terms)
 * [Git Commands](#git-commands)
+* [Git Workflow](#git-workflow)
 
 # What is Git and Github?
 
@@ -66,8 +67,8 @@ A PR (pull request) is a request to merge your changes from your branch into ano
 * `git commit`: commit the staged changes, adds a new “checkpoint”
     * `-a`: Add all changes of tracked files
     * `-m`: Add a message to the commit
-* git push: publish changes to a repo hosted on a remote server (GitHub)
-* git pull: update local repo with new changes from remote repo
+* `git push`: publish changes to a repo hosted on a remote server (GitHub)
+* `git pull`: update local repo with new changes from remote repo
 
 # Git Workflow
 * If you don’t have the repo: `git clone`
