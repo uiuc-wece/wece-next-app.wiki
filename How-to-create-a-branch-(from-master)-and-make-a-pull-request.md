@@ -1,18 +1,11 @@
 # Contents
 * [How to create a new branch (from master)](#how-to-create-a-new-branch-from-master)
-
     * [Step 1: get the latest version of master](#step-1-get-the-latest-version-of-master)
-
     * [Step 2: create a new branch](#step-2-create-a-new-branch)
-
     * [Step 3: make your first commit](#step-3-make-your-first-commit)
-
     * [Step 4: push your branch](#step-4-push-your-branch)
-
 * [How to create a pull request](#how-to-create-a-pull-request)
-
     * [Step 1: open a new pull request](#step-1-open-a-new-pull-request)
-
     * [Step 2: write the pull request](#step-2-write-the-pull-request)
 
 # How to create a new branch (from master)
