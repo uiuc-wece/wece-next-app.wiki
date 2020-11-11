@@ -1,11 +1,11 @@
 # Contents
 
-* [Check Branch](check-branch)
-* [Check Current Directory](check-current-directory)
-* [Check Status](check-status)
-* [Staging Changes](staging-changes)
-* [Commit Changes](commit-changes)
-* [Push Branch](push-branch)
+* [Check Branch](#check-branch)
+* [Check Current Directory](#check-current-directory)
+* [Check Status](#check-status)
+* [Staging Changes](#staging-changes)
+* [Commit Changes](#commit-changes)
+* [Push Branch](#push-branch)
 
 # Check Branch
 ## Look at current branch
