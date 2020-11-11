@@ -1,14 +1,9 @@
 # Contents
 * [Component setup](#component-setup)
-
     * [Create new story](#create-new-story)
-
     * [Add stories file](#add-stories-file)
-
     * [Setup stories file](#setup-stories-file)
-
     * [Add arguments](#add-arguments)
-
 * [View Storybook](#view-storybook)
 
 # Component setup
